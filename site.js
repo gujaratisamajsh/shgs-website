@@ -21,7 +21,7 @@
     const photo=img?'<img src="'+esc(img)+'" alt="'+esc(title)+'" loading="lazy" onerror="this.remove()">':'<div class="banner-fallback"></div>';
     const cta=kind==="event"||kind==="past"?"View event details":kind==="membership"?"Join / renew membership":kind==="donation"?"Donate to SHGS":"Visit SHGS shop";
     const meta=kind==="event"?(esc(when)+(end(c)?" – "+esc(date(end(c))):"")):esc(o.eyebrow||c.category||"SHGS");
-    return '<article class="dynamic-card '+(kind==="past"?"past":"")+'">'+photo+'<div class="dynamic-card-body"><span class="meta">'+meta+'</span><h3>'+esc(title)+'</h3><p>'+esc(desc)+'</p>'+chips+'<a class="btn" href="'+esc(link(c))+'" target="_blank" rel="noopener noreferrer">'+cta+' ↗</a></div></article>';
+    return '<article class="dynamic-card '+(kind==="past"?"past":"")+'">'+photo+'<div class="dynamic-card-body"><span class="meta">'+meta+'</span><h3>'+esc(title)+'</h3>'+(kind==="event"||kind==="past"?"":'<p>'+esc(desc)+'</p>')+chips+'<a class="btn" href="'+esc(link(c))+'" target="_blank" rel="noopener noreferrer">'+cta+' ↗</a></div></article>';
   }
   async function init(){
     let overrides={};try{const r=await fetch("site-content.json",{cache:"no-store"});if(r.ok)overrides=await r.json();}catch{}
