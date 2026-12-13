@@ -1,0 +1,16 @@
+{
+  "organisation": "Southern Highlands Gujarati Samaj Inc.",
+  "tagline": "Community • Culture • Connection • Celebration",
+  "campaignOverrides": {
+    "661ebb52-c5e7-4509-870f-025a38be64cd": {
+      "eyebrow": "Join our community",
+      "displayDescription": "Become part of the Southern Highlands Gujarati Samaj community. Current membership categories and prices are synchronised from Zeffy."
+    },
+    "28c9483c-22cc-42f4-b374-f7c91dd222ff": {
+      "eyebrow": "Support our community",
+      "displayDescription": "Your contribution helps SHGS deliver cultural festivals, family events and community activities across the Southern Highlands."
+    }
+  },
+  "eventOverrides": {},
+  "lastUpdatedText": "Campaign details synchronise automatically from Zeffy every five minutes."
+}
