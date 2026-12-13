@@ -117,12 +117,18 @@ function publicCampaign(c) {
     banner_url: c.banner_url || null,
     logo_url: c.logo_url || null,
     currency: c.currency || "aud",
-    rates: (c.reporting?.rates || c.rates || []).filter(r => !r.archived && !r.hidden && !r.is_add_on).map(r => ({\n      title: r.title || "Option",\n      amount_cents: Number(r.amount_cents || 0),\n      currency: r.currency || c.currency || "aud"\n    })),\n    occurrences: (c.occurrences || []).map(o => ({
+    rates: (c.reporting?.rates || c.rates || []).filter(r => !r.archived && !r.hidden && !r.is_add_on).map(r => ({
+      title: r.title || "Option",
+      amount_cents: Number(r.amount_cents || 0),
+      currency: r.currency || c.currency || "aud"
+    })),
+    occurrences: (c.occurrences || []).map(o => ({
       id: o.id || null,
       start: Number(o.start || o.start_date || 0) || null,
       end: Number(o.end || o.end_date || 0) || null
     })),
-    start_date: Number(c.start_date || 0) || null,\n    end_date: Number(c.end_date || 0) || null
+    start_date: Number(c.start_date || 0) || null,
+    end_date: Number(c.end_date || 0) || null
   };
 }
 
