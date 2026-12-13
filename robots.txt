@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://gujaratisamajsh.github.io/shgs-website/sitemap.xml
