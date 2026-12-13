@@ -18,7 +18,7 @@
     const o=overrides[c.id]||{},title=o.title||c.title||"SHGS campaign",desc=o.displayDescription||plain(c.description)||"Visit Zeffy for campaign details.";
     const img=o.banner||image(c),rs=rates(c),when=kind==="event"?(start(c)?dateTime(start(c)):"Upcoming event"):"Current campaign";
     const chips=rs.length?'<div class="price-list">'+rs.map(r=>'<span class="price-chip">'+esc(r.title)+' · '+AUD.format(Number(r.amount_cents||0)/100)+'</span>').join("")+'</div>':"";
-    const photo=img?'<img src="'+esc(img)+'" alt="'+esc(title)+'" loading="lazy" onerror="this.remove()">':'<div class="banner-fallback"></div>';
+    const photo=img?'<img src="'+esc(img)+'" alt="'+esc(title)+' — Southern Highlands Gujarati Samaj campaign banner" loading="lazy" decoding="async" onerror="this.remove()">':'<div class="banner-fallback"></div>';
     const cta=kind==="event"||kind==="past"?"View event details":kind==="membership"?"Join / renew membership":kind==="donation"?"Donate to SHGS":"Visit SHGS shop";
     const meta=kind==="event"?(esc(when)+(end(c)?" – "+esc(date(end(c))):"")):esc(o.eyebrow||c.category||"SHGS");
     return '<article class="dynamic-card '+(kind==="past"?"past":"")+'">'+photo+'<div class="dynamic-card-body"><span class="meta">'+meta+'</span><h3>'+esc(title)+'</h3>'+(kind==="event"||kind==="past"?"":'<p>'+esc(desc)+'</p>')+chips+'<a class="btn" href="'+esc(link(c))+'" target="_blank" rel="noopener noreferrer">'+cta+' ↗</a></div></article>';
