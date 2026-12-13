@@ -79,7 +79,8 @@ async function buildSiteData(env) {
     pastEvents: pastEvents.sort((a, b) => eventStart(b) - eventStart(a)).map(publicCampaign),
     memberships: active.filter(c => c.category === "MembershipV2").map(publicCampaign),
     donations: active.filter(c => c.category === "DonationForm" || c.category === "PeerToPeerCampaign").map(publicCampaign),
-    refreshedAt: new Date().toISOString(),
+    shops: active.filter(c => c.category === "Shop").map(publicCampaign),
+    syncedAt: new Date().toISOString(),
     refreshMinutes: 5
   };
 }
@@ -113,16 +114,15 @@ function publicCampaign(c) {
     status: c.status || null,
     isArchived: Boolean(c.is_archived || c.deleted_at),
     url: c.url || null,
-    bannerUrl: c.banner_url || null,
-    logoUrl: c.logo_url || null,
+    banner_url: c.banner_url || null,
+    logo_url: c.logo_url || null,
     currency: c.currency || "aud",
-    occurrences: (c.occurrences || []).map(o => ({
+    rates: (c.reporting?.rates || c.rates || []).filter(r => !r.archived && !r.hidden && !r.is_add_on).map(r => ({\n      title: r.title || "Option",\n      amount_cents: Number(r.amount_cents || 0),\n      currency: r.currency || c.currency || "aud"\n    })),\n    occurrences: (c.occurrences || []).map(o => ({
       id: o.id || null,
       start: Number(o.start || o.start_date || 0) || null,
       end: Number(o.end || o.end_date || 0) || null
     })),
-    startDate: Number(c.start_date || 0) || null,
-    endDate: Number(c.end_date || 0) || null
+    start_date: Number(c.start_date || 0) || null,\n    end_date: Number(c.end_date || 0) || null
   };
 }
 
