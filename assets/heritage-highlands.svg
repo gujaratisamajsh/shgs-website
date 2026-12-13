@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 620" role="img" aria-labelledby="title desc">
+<title id="title">Indian heritage meets the Southern Highlands</title><desc id="desc">A colourful illustration blending Gujarati architecture, peacock feathers, diya lamps and rangoli with the rolling green hills, eucalyptus trees and sandstone heritage buildings of the Southern Highlands of New South Wales.</desc>
+<defs>
+ <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#f7d88d"/><stop offset="1" stop-color="#fff3d4"/></linearGradient>
+ <linearGradient id="hill" x2="0" y2="1"><stop stop-color="#9eb783"/><stop offset="1" stop-color="#547c62"/></linearGradient>
+ <linearGradient id="saffron" x2="1" y2="1"><stop stop-color="#f6bd53"/><stop offset="1" stop-color="#d86d32"/></linearGradient>
+ <linearGradient id="teal" x2="0" y2="1"><stop stop-color="#138078"/><stop offset="1" stop-color="#07504f"/></linearGradient>
+ <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="2.3" fill="#fff3d4" opacity=".8"/></pattern>
+</defs>
+<rect width="1600" height="620" rx="34" fill="url(#sky)"/>
+<circle cx="800" cy="180" r="110" fill="#f3b94f" opacity=".38"/>
+<!-- distant highlands hills -->
+<path d="M0 350 Q180 190 370 330 T760 300 T1130 320 T1600 250 V620 H0Z" fill="#c0c99a"/>
+<path d="M0 420 Q210 280 420 405 T840 360 T1220 390 T1600 330 V620 H0Z" fill="url(#hill)"/>
+<path d="M0 485 Q230 390 480 470 T960 430 T1320 455 T1600 410 V620 H0Z" fill="#3f715d"/>
+<!-- Gujarati haveli arch on left -->
+<path d="M120 620 V300 Q120 115 320 115 Q520 115 520 300 V620Z" fill="#a94e31"/>
+<path d="M155 620 V306 Q155 150 320 150 Q485 150 485 306 V620Z" fill="#f4c36d"/>
+<path d="M190 620 V315 Q190 190 320 190 Q450 190 450 315 V620Z" fill="#fff0c8"/>
+<path d="M210 620 V330 Q210 210 320 210 Q430 210 430 330 V620Z" fill="#0b6662"/>
+<path d="M238 620 V335 Q238 235 320 235 Q402 235 402 335 V620Z" fill="#f6d38b"/>
+<!-- carved haveli details -->
+<path d="M120 315 H520 M150 285 H490 M170 260 H470" stroke="#85412d" stroke-width="12" fill="none"/>
+<g fill="#0b6662"><circle cx="190" cy="292" r="9"/><circle cx="450" cy="292" r="9"/><circle cx="320" cy="128" r="10"/></g>
+<path d="M160 355 Q320 290 480 355" stroke="#d46e35" stroke-width="12" fill="none"/>
+<g fill="#f7d88d"><path d="M205 390 l18 -30 18 30 -18 30Z"/><path d="M400 390 l18 -30 18 30 -18 30Z"/><circle cx="320" cy="320" r="17"/></g>
+<!-- peacock motif -->
+<g transform="translate(320 470)">
+ <path d="M0 90 Q-25 20 -5 -55 Q18 -5 20 30 Q65 -12 83 -62 Q90 10 45 65 Q95 50 120 12 Q105 85 30 110Z" fill="#08736c"/>
+ <path d="M-4 45 Q-65 -10 -72 -65 Q-20 -45 0 5 Q-18 -62 5 -105 Q35 -60 22 0 Q60 -42 98 -45 Q70 15 24 50Z" fill="#0e8a80"/>
+ <path d="M10 80 Q-12 10 5 -70" stroke="#f4c36d" stroke-width="6" fill="none"/>
+ <circle cx="8" cy="-70" r="11" fill="#f3bd4f"/><circle cx="8" cy="-70" r="5" fill="#a94e31"/>
+</g>
+<!-- right: sandstone heritage cottage -->
+<g transform="translate(1100 260)">
+ <path d="M0 180 L210 35 430 180 V360 H0Z" fill="#b9794c"/>
+ <path d="M-20 185 L210 15 450 185" fill="none" stroke="#8b5038" stroke-width="22" stroke-linejoin="round"/>
+ <rect x="45" y="190" width="100" height="170" rx="48" fill="#f4d9a6"/>
+ <rect x="260" y="190" width="100" height="170" rx="48" fill="#f4d9a6"/>
+ <rect x="170" y="225" width="85" height="135" fill="#744537"/>
+ <path d="M170 225 Q212 160 255 225" fill="#744537"/>
+ <path d="M40 205 H145 M255 205 H365" stroke="#e8bd83" stroke-width="10"/>
+</g>
+<!-- eucalyptus trees -->
+<g fill="#426f5a">
+ <path d="M930 620 Q960 470 940 330 Q910 255 930 210 Q980 245 980 310 Q1020 245 1060 250 Q1060 325 990 370 Q1025 470 1020 620Z"/>
+ <path d="M1460 620 Q1430 480 1465 360 Q1420 290 1455 235 Q1515 260 1500 335 Q1555 285 1590 320 Q1575 390 1505 410 Q1535 520 1520 620Z"/>
+</g>
+<g fill="#739578"><circle cx="940" cy="220" r="64"/><circle cx="1000" cy="255" r="75"/><circle cx="905" cy="285" r="60"/><circle cx="1465" cy="245" r="70"/><circle cx="1520" cy="300" r="78"/><circle cx="1415" cy="310" r="58"/></g>
+<!-- small diya lamps and floral/rangoli pattern -->
+<g transform="translate(700 485)">
+ <path d="M-45 0 Q0 50 45 0 Q0 18 -45 0Z" fill="#d96e32"/><path d="M0 -35 Q-20 -5 0 5 Q20 -5 0 -35Z" fill="#f7b83e"/><path d="M0 -18 Q-9 -4 0 0 Q9 -4 0 -18Z" fill="#fff3bd"/>
+</g>
+<g transform="translate(820 485)">
+ <path d="M0 -48 Q12 -15 48 0 Q12 12 0 48 Q-12 12 -48 0Q-12 -15 0 -48Z" fill="#d96e32"/>
+ <circle r="14" fill="#f7d88d"/><circle r="5" fill="#0b6662"/>
+</g>
+<g fill="#fff0c8" opacity=".85"><circle cx="650" cy="180" r="6"/><circle cx="680" cy="145" r="4"/><circle cx="900" cy="130" r="5"/><circle cx="1030" cy="170" r="4"/><circle cx="580" cy="250" r="4"/></g>
+<rect width="1600" height="620" rx="34" fill="url(#dots)" opacity=".15"/>
+</svg>
