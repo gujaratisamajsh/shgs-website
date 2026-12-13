@@ -24,7 +24,7 @@
     return '<article class="dynamic-card '+(kind==="past"?"past":"")+'">'+photo+'<div class="dynamic-card-body"><span class="meta">'+meta+'</span><h3>'+esc(title)+'</h3><p>'+esc(desc)+'</p>'+chips+'<a class="btn" href="'+esc(link(c))+'" target="_blank" rel="noopener noreferrer">'+cta+' ↗</a></div></article>';
   }
   async function init(){
-    let overrides={};try{const r=await fetch("/site-content.json",{cache:"no-store"});if(r.ok)overrides=await r.json();}catch{}
+    let overrides={};try{const r=await fetch("site-content.json",{cache:"no-store"});if(r.ok)overrides=await r.json();}catch{}
     const ids=["shgs-upcoming-events","shgs-past-events","shgs-membership-list","shgs-donation-list","shgs-shop-list"];
     if(!apiBase||apiBase.includes("REPLACE-WITH")){ids.forEach(id=>{if($(id))$(id).innerHTML=empty("Live Zeffy campaigns will appear here once the secure integration service is configured.");});return;}
     try{
